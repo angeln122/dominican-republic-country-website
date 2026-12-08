@@ -6,10 +6,12 @@ body {
 div {
     background-color: white;
     border: 3px solid black;
-    width: 700px;
+    width: 1900px;
     text-align:center;
 }
-
+a{
+    text-decoration:none;
+}
 
 a:hover {
     color: red;
