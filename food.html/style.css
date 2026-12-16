@@ -1,6 +1,6 @@
 body {
     font-family: Arial;
-    background-size: 35%;
+    
 }
 
 div {
@@ -8,6 +8,12 @@ div {
     border: 3px solid black;
     width: 1900px;
     text-align:center;
+.food_images{
+        background-color: #C1C1C1;
+    border: 3px solid green;
+    
+    text-align:center;
+    }
 }
 a{
     text-decoration:none;
