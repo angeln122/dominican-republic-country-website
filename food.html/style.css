@@ -1,24 +1,31 @@
 body {
-    font-family: Arial;
-    
+  font-family: Arial;
+  background-size:auto;
 }
 
 div {
-    background-color: white;
-    border: 3px solid black;
-    width: 1900px;
-    text-align:center;
-.food_images{
-        background-color: #C1C1C1;
-    border: 3px solid green;
-    
-    text-align:center;
-    }
+  background-color: lightblue;
+  border: 3px solid black;
+  width: 800px;
+  margin: 20px auto;
+  padding:15px;
+  text-align: center;
 }
-a{
-    text-decoration:none;
+
+.food_images {
+  background-color: brown;
+  border: 3px solid green;
+  width: 800px;
+  margin: 20px auto;
+  padding: 15px;
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+  margin: 10px;
 }
 
 a:hover {
-    color: red;
+  color: red;
 }

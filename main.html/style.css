@@ -7,10 +7,12 @@ div {
     background-color: white;
     border: 3px solid black;
     width: 1700px;
+    padding:15px;
     text-align:center;
 }
 a{
     text-decoration:none;
+    margin: 10px;
 }
 
 a:hover {
